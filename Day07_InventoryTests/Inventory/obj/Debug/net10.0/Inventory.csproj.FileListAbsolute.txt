@@ -1,0 +1,11 @@
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/bin/Debug/net10.0/Inventory.deps.json
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/bin/Debug/net10.0/Inventory.dll
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/bin/Debug/net10.0/Inventory.pdb
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/Inventory.GeneratedMSBuildEditorConfig.editorconfig
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/Inventory.AssemblyInfoInputs.cache
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/Inventory.AssemblyInfo.cs
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/Inventory.csproj.CoreCompileInputs.cache
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/Inventory.dll
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/refint/Inventory.dll
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/Inventory.pdb
+/Users/akutsyn/Training/Sprint2/Day07_InventoryTests/Inventory/obj/Debug/net10.0/ref/Inventory.dll

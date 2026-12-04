@@ -1,0 +1,14 @@
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/bin/Debug/net10.0/Day06_FileImportValidator
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/bin/Debug/net10.0/Day06_FileImportValidator.deps.json
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/bin/Debug/net10.0/Day06_FileImportValidator.runtimeconfig.json
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/bin/Debug/net10.0/Day06_FileImportValidator.dll
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/bin/Debug/net10.0/Day06_FileImportValidator.pdb
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.AssemblyInfoInputs.cache
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.AssemblyInfo.cs
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.csproj.CoreCompileInputs.cache
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.dll
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/refint/Day06_FileImportValidator.dll
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.pdb
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/Day06_FileImportValidator.genruntimeconfig.cache
+/Users/akutsyn/Training/Sprint2/Day06_FileImportValidator/Day06_FileImportValidator/obj/Debug/net10.0/ref/Day06_FileImportValidator.dll
