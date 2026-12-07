@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SlotsValidation.Tests/SlotsValidation.Tests.csproj" />
+  <Project Path="SlotsValidation/SlotsValidation.csproj" />
+</Solution>
